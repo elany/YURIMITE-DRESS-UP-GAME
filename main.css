@@ -4,14 +4,18 @@ body {
     background-size: auto;
 }
 
+.container {
+    width: 100vw;
+}
+
 .ornaments {
   position: absolute;
-  bottom: 280px;
+  bottom: 95%;
 }
 
 .overlayers {
   position: absolute;
-  bottom: 140px;
+  bottom: 75%;
 }
 
 .shoes {
@@ -26,7 +30,7 @@ body {
 
 .shirts {
   position: absolute;
-  bottom: 130px;
+  bottom: 72vh;
 }
 
 .bottoms {
