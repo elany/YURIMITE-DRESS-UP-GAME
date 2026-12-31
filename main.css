@@ -1,0 +1,26 @@
+body {
+  background-image: url("https://github.com/elany/YURIMITE-DRESS-UP-GAME/blob/main/IMG/BACKGROUND.png?raw=true");
+    background-repeat: no-repeat;
+    background-size: auto;
+}
+
+.ornaments {
+  position: absolute;
+  bottom: 280px;
+}
+
+.overlayers {
+  position: absolute;
+  bottom: 140px;
+}
+
+.shoes {
+  position: absolute;
+  bottom: 40px;
+}
+
+.dresses {
+  position: absolute;
+  bottom: 0px;
+}
+
