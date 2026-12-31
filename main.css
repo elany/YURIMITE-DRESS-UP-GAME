@@ -21,6 +21,22 @@ body {
 
 .dresses {
   position: absolute;
+  bottom: 20px;
+}
+
+.shirts {
+  position: absolute;
+  bottom: 130px;
+}
+
+.bottoms {
+  position: absolute;
+  bottom: 90px;
+}
+
+.socks {
+  position: absolute;
   bottom: 0px;
 }
+
 
