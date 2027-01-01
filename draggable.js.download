@@ -3,3 +3,21 @@ Draggable.create(".costume", {
   type: "x,y",
   autoScroll: true
 });
+
+function playPause() {
+    var audioT = document.getElementById('music');
+    if (audioT.paused) {
+        audioT.play(); 
+        $('.pause-btn').show();
+        $('.play-btn').hide();
+    } else {
+        audioT.pause(); 
+        $('.play-btn').show();
+        $('.pause-btn').hide();
+    }
+}
+
+function myFunction() {
+  var popup = document.getElementById("myPopup");
+  popup.classList.toggle("show");
+}
