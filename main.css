@@ -2,55 +2,129 @@ body {
     background-image: url("https://github.com/elany/YURIMITE-DRESS-UP-GAME/blob/main/IMG/BACKGROUND.png?raw=true");
     background-repeat: no-repeat;
     background-size: auto;
-    max-height: 100vh;
-    max-width: 100vw;
 }
+
+
+button {
+	margin: 10px;
+	-webkit-transform: scale(1);
+	transform: scale(1);
+	-webkit-transition: .2s ease-in-out;
+	transition: .2s ease-in-out;
+	border-color: transparent;
+	background-color: transparent;
+    }
+
+button:hover {
+    transform: scale(1.27);
+    }
 
 .ornaments {
   position: absolute;
-  bottom: 95%;
+  bottom: 97%;
   left: 7vw;
 }
 
 .overlayers {
   position: absolute;
-  bottom: 82%;
+  bottom: 87%;
   left: 7vw;
 }
 
 .shoes {
   position: absolute;
-  bottom: -8%;
+  bottom: 14%;
   left: 15vw;
 }
 
 .dresses {
   position: absolute;
-  bottom: 55%;
+  bottom: 67%;
   left: 7vw;
 }
 
 .shirts {
   position: absolute;
-  bottom: 79%;
+  bottom: 81%;
   left: 7vw;
 }
 
 .bottoms {
   position: absolute;
-  bottom: 22%;
+  bottom: 39%;
   left: 7vw;
 }
 
 .socks {
   position: absolute;
-  bottom: 35%;
+  bottom: 44%;
   left: 10vw;
 }
 
 .gloves {
   position: absolute;
-  bottom: 55%;
+  bottom: 64%;
   left: 7vw;
 }
 
+.popup {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+/* The actual popup */
+.popuptext {
+  visibility: hidden;
+  width: 50vw;
+  background-color: #40a3a7;
+  color: #fff;
+  text-align: center;
+  border-radius: 6px;
+  padding: 27px 0 20px 0;
+  position: absolute;
+  z-index: 1;
+  top: 110%;
+  left: 0%;
+}
+
+/* Popup arrow */
+.popup .popuptext::after {
+  content: "";
+  position: absolute;
+  bottom: 100%;
+  left: 27px;
+  margin-left: -7px;
+  border-width: 7px;
+  border-style: solid;
+  border-color: transparent transparent #40a3a7 transparent;
+}
+
+/* Toggle this class - hide and show the popup */
+.popup .show {
+  visibility: visible;
+  -webkit-animation: fadeIn 1s;
+  animation: fadeIn 1s;
+}
+
+/* Add animation (fade in the popup) */
+@-webkit-keyframes fadeIn {
+  from {opacity: 0;} 
+  to {opacity: 1;}
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity:1 ;}
+}
+
+p {
+  font-family: "Bubblegum Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 1.5em;
+}
