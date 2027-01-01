@@ -85,7 +85,7 @@ button:hover {
   color: #fff;
   text-align: center;
   border-radius: 6px;
-  padding: 27px 0 20px 0;
+  padding: 27px 20px 20px 20px;
   position: absolute;
   z-index: 1;
   top: 110%;
